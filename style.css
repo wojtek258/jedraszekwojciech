@@ -1,0 +1,183 @@
+
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #121225;
+    color: white;
+}
+
+
+header {
+    background: linear-gradient(90deg, #5b2c83, #a044a0);
+    text-align: center;
+    padding: 35px;
+}
+
+header h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+
+nav {
+    background-color: #24243e;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e5aaff;
+}
+
+
+main {
+    width: 85%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+
+section {
+    background-color: #22223c;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+section h2 {
+    color: #d69aff;
+}
+
+
+input {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+}
+
+button {
+    padding: 12px 20px;
+    background-color: #9b59b6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #8e44ad;
+}
+
+
+footer {
+    background-color: #24243e;
+    text-align: center;
+    padding: 20px;
+    color: #cccccc;
+}
+
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    main {
+        width: 90%;
+    }
+}
+
+
+#artists-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.artist-card {
+    background: linear-gradient(135deg, #343454, #292943);
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #494968;
+    transition: 0.3s;
+}
+
+.artist-card:hover {
+    transform: translateY(-5px);
+    border-color: #d69aff;
+}
+
+.artist-number {
+    color: #78dfd0;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.artist-card h3 {
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.artist-card p {
+    color: #ccccdd;
+    font-size: 14px;
+}
+
+.music-genre {
+    display: inline-block;
+    background-color: #75449b;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+
+@media (max-width: 700px) {
+    #artists-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    #artists-list {
+        grid-template-columns: 1fr;
+    }
+}
+.theme-switch {
+    text-align: center;
+    margin-top: 20px;
+}
+
+body.light-theme {
+    background-color: #f0eff8;
+    color: #22223c;
+}
+
+body.light-theme section {
+    background-color: white;
+}
+
+body.light-theme nav,
+body.light-theme footer {
+    background-color: #ded8ed;
+}
+
+body.light-theme nav a {
+    color: #292943;
+}
